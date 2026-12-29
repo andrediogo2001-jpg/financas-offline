@@ -1,4 +1,4 @@
-const CACHE = "financas-standalone-v1";
+const CACHE = "financas-standalone-v2";
 const PRECACHE = [
   "./",
   "./index.html",
@@ -7,9 +7,9 @@ const PRECACHE = [
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./placeholders/photo.svg",
-  "./assets/index-BlS1tmph.js",
-  "./assets/index-DCnV6IJY.css",
-  "./assets/local-api-pdnXEKIw.js"
+  "./assets/index-B2viSfSR.css",
+  "./assets/index-BOPz5uSg.js",
+  "./assets/local-api-BX-uzyGG.js"
 ];
 
 self.addEventListener("install", (event) => {
